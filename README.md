@@ -536,4 +536,6 @@ CMakeLists.txt                  # CMake build (alternative to build.ps1)
 
 ## License
 
-No license file was included in the source archive. Publication of this repository does not add or imply a new license; original authors retain their applicable rights.
+KEVLAR is released under the [MIT License](LICENSE).
+
+Third-party components keep their own licenses. Release binaries statically link Unicorn and Keystone, which are GPL-2.0, so those binaries are distributed under GPL-2.0 terms.
