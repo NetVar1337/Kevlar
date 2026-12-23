@@ -332,7 +332,6 @@
     <ClInclude Include="api\rtl\crt_string.h" />
     <ClInclude Include="api\rtl\rtl_hash.h" />
     <ClInclude Include="include\common.h" />
-    <ClInclude Include="include\nt_define.h" />
     <ClInclude Include="include\ntoskrnl_struct.h" />
     <ClInclude Include="include\utils.h" />
     <ClInclude Include="host\config\config.h" />

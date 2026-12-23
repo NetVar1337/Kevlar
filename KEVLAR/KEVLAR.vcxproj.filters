@@ -410,9 +410,6 @@
     <ClInclude Include="include\common.h">
       <Filter>include</Filter>
     </ClInclude>
-    <ClInclude Include="include\nt_define.h">
-      <Filter>include</Filter>
-    </ClInclude>
     <ClInclude Include="include\ntoskrnl_struct.h">
       <Filter>include</Filter>
     </ClInclude>

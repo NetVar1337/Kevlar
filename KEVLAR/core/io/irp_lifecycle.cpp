@@ -4,7 +4,7 @@
 #include "core/memory/unicorn_memory.h"
 #include "core/object/handle_manager.h"
 #include "core/process/unicorn_threading.h"
-#include "include/nt_define.h"
+#include <ntstatus.h>
 #include "include/ntoskrnl_struct.h"
 #include <Logger/Logger.h>
 #include <algorithm>

@@ -8,7 +8,7 @@
 #include "host/config/config.h"
 
 #include "core/object/handle_manager.h"
-#include "include/nt_define.h"
+#include <ntstatus.h>
 #include <Logger/Logger.h>
 
 #include "core/loader/environment.h"
