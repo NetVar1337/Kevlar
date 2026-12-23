@@ -6,7 +6,8 @@ on:
 
 jobs:
   msvc:
-    runs-on: windows-latest
+    # build.ps1 generates for Visual Studio 2022, which windows-latest no longer ships.
+    runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,4 +30,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: KEVLAR-Release
-          path: builds/Release/KEVLAR.exe
+          path: |
+            builds/Release/KEVLAR.exe
+            builds/Release/kevlar-vtil.dll
+            builds/Release/kevlar-vtil-host.ps1
+          if-no-files-found: error
